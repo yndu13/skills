@@ -4,7 +4,7 @@ description: >
   Initialize and manage Alibaba Cloud SDK clients in Java. Covers singleton pattern, thread safety, endpoint vs region
   configuration, VPC endpoints, sync vs async clients, and file upload APIs. Use when the user creates Java SDK clients,
   configures endpoints, asks about thread safety, singleton patterns, async calls, or VPC endpoint setup.
-version: 0.0.1
+version: 0.0.2-beta
 ---
 
 # Client Initialization Best Practices (Java)
@@ -14,6 +14,7 @@ version: 0.0.1
 - **Client is thread-safe** — safe to share across threads without synchronization.
 - **Use singleton pattern** — do NOT create new client instances per request. Frequent `new Client()` calls waste resources and hurt performance.
 - Prefer **explicit endpoint** over region-based endpoint resolution.
+- preview version
 
 ## Recommended Client Creation
 
